@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.avi
+*.mp4
+*.csv
+*.png
+!screenshots/*.png
+.env
+.vscode/
+.idea/
